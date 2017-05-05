@@ -10,6 +10,6 @@ Because of a serial issue, make sure to turn on the pi without the imu plugged i
 
 To run our kalman filter with combined Odometry data published to ros topic combined_odom, type the following in command line: 
 
-     roslaunch comprobo_imu_sensor_fusion/ bringup.launch host:= IP_address of rasp pi 
+     roslaunch comprobo_imu_sensor_fusion bringup.launch host:= IP_address of rasp pi 
 
 You should now be able to see combined_odom messages that incorporates imu data. 
