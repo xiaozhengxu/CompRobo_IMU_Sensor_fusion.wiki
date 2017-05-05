@@ -1,5 +1,7 @@
 Welcome to the CompRobo_IMU_Sensor_fusion wiki!
+
 To install, clone the repo onto your computer.
+
 Also clone this repo which contains the code to read imu data from the web socket and publish to ros, as well as code to run on the arduino firmware. [https://github.com/xiaozhengxu/razor_imu_9dof](https://github.com/xiaozhengxu/razor_imu_9dof)
 
 On the raspberry pi, clone and pull from https://github.com/xiaozhengxu/CompRoboPrep. The only file that changed from Paul's CompRoboPrep is imu_redirect.py in CompRobo/PiSetupFiles. 
